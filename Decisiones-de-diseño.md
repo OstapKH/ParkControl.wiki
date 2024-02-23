@@ -10,3 +10,7 @@ Comunicación constante durante todo el proyecto, con reuniones semanales.
 * **Visual Studio Code** como herramienta princípal.
 * **Git** como sistema de control de versiones y **GitHub** como plataforma de alojamiento de repositorios.
 * **Discord** como canal principal de comunicación para discusiones rápidas y preguntas entre los miembros del equipo. 
+
+## Hito 1
+## Hito 2
+## Hito 3
