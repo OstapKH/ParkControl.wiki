@@ -1,6 +1,6 @@
 ## Hito 0
 ### Flujo del trabajo
-Utilizaremos la metodología Kanban para el desarrollo del proyecto. Tendremos un tablero Kanban dividido en columnas que representan diferentes etapas del flujo de trabajo, como "Por hacer", "En progreso", "Evaluación" y "Hecho".
+Utilizaremos la metodología Kanban para el desarrollo del proyecto. Tendremos un tablero Kanban dividido en columnas que representan diferentes etapas del flujo de trabajo, como "Por hacer", "En progreso", "En revisión" y "Hecho".
 ### Seguimiento del proyecto
 Realizaremos reuniones de revisión del tablero Kanban de forma regular, a la semana. Durante estas reuniones, revisaremos el estado de las tarjetas en el tablero, discutiremos cualquier problema o bloqueo y reajustaremos las prioridades según sea necesario.
 ### Reuniones
