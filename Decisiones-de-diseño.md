@@ -32,7 +32,7 @@ Desde el punto de vista del diseño y desarrollo de software, se realizarán las
 
 Desde el punto de vista del diseño y desarrollo de software, se realizarán las siguientes actuaciones:
 
-1. **Implementar aplicaciones para el control del sistema**: Desarrollaremos una página web que permitirá a los usuarios interactuar con el sistema de manera sencilla.
+1. **Implementar aplicacion para el control del sistema**: Desarrollaremos una página web que permitirá a los usuarios interactuar con el sistema de manera sencilla.
 2. **Integración con los endpoints HTTP**: La aplicación desarrollada invocará a los endpoints HTTP de la API para realizar operaciones como el control de entradas y salidas de vehículos, la gestión de tarifas y abonos, y la consulta de informes.
 3. **Interfaz de usuario amigable**: Nos aseguraremos de que las aplicaciones tengan una interfaz de usuario amigable y fácil de usar. Esto incluirá la creación de formularios, menús y pantallas que faciliten la interacción con el sistema.
 4. **Pruebas de usabilidad**: Realizaremos pruebas de usabilidad con usuarios reales para obtener feedback sobre las aplicaciones desarrolladas. Con base en este feedback, realizaremos ajustes y mejoras para asegurar que las aplicaciones sean intuitivas y eficientes.
