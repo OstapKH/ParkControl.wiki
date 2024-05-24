@@ -1,0 +1,1 @@
+![Use case diagram](https://github.com/OstapKH/dss2023-2024-ParkControl/blob/main/docs/use-case-diagram/Use%20case%20diagram.png)
