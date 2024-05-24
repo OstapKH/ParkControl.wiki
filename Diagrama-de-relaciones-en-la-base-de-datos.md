@@ -1,1 +1,1 @@
-m,l
+![DB relations](https://github.com/OstapKH/dss2023-2024-ParkControl/blob/main/docs/database-relations-diagram/DB-relations.png)
